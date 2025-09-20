@@ -1,0 +1,65 @@
+*
+{
+   margin: 0px;
+   padding: 0px;
+   box-sizing: border-box;
+}
+.oswald-uniquifier
+{
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: weight;
+  font-style: normal;
+}
+#imagen1
+{
+ width: 100%;
+ margin-top: 80px;
+}
+#menuprincipal
+{
+width: 100%;
+display: flex;
+position: absolute;
+
+}
+.botonmenuprincipal
+{
+    width: 25%;
+    height: 80px;
+    background-color: #03318C;
+    text-align: center;
+    padding: 35px;
+    color: #2BB9D9;
+    font-weight: bold;
+    box-shadow: 5px 5px 20px 5px black;
+}
+
+
+#galeria
+{
+    display: flex;
+}
+#contavideo
+{
+   width: 40%;
+   margin-left: 10%;
+   margin-top: 60px;
+}
+#contimage
+{
+  width: 40%;
+  margin-left: 3%;
+  margin-top: 60px;
+}
+#imagen2
+{
+  width: 560px; 
+  height: 315px;
+ 
+}
+#footer
+{
+    text-align: center;
+
+}
